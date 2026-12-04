@@ -1,9 +1,11 @@
 
 import axios from "axios";
 
-const API_URL = "http://localhost:3000/animals";
-const REQUESTS_URL = "http://localhost:3000/adoptionRequests";
-const ADOPTERS_URL = "http://localhost:3000/adopters";
+const BASE_URL = "https://pawcare-be-2.onrender.com";
+
+const API_URL = `${BASE_URL}/animals`;
+const REQUESTS_URL = `${BASE_URL}/adoptionRequests`;
+const ADOPTERS_URL = `${BASE_URL}/adopters`;
 
 // Animals
 export const getAnimals = () => axios.get(API_URL);
